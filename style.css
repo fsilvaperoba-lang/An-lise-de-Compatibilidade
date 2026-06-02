@@ -1,0 +1,547 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --bg:#f5f6f2;
+
+    --card:#ffffffcc;
+
+    --text:#111111;
+
+    --text-secondary:#6b7280;
+
+    --green:#7ca982;
+
+    --green-dark:#5f8f67;
+
+    --border:rgba(255,255,255,.5);
+
+    --shadow:
+    0 20px 60px rgba(0,0,0,.08);
+
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    min-height:100vh;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+}
+
+/* ===========================
+   FUNDO
+=========================== */
+
+.background-glow{
+
+    position:fixed;
+
+    width:900px;
+    height:900px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(124,169,130,.25),
+        transparent 70%
+    );
+
+    filter:blur(80px);
+
+    top:-250px;
+    right:-200px;
+
+    z-index:-2;
+}
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:700px;
+    height:700px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(180,220,190,.18),
+        transparent 70%
+    );
+
+    bottom:-250px;
+    left:-200px;
+
+    filter:blur(80px);
+
+    z-index:-2;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+}
+
+/* ===========================
+   CARD PRINCIPAL
+=========================== */
+
+.card{
+
+    width:100%;
+    max-width:900px;
+
+    background:var(--card);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid var(--border);
+
+    border-radius:32px;
+
+    padding:60px;
+
+    box-shadow:var(--shadow);
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 18px;
+
+    border-radius:999px;
+
+    background:#edf6ee;
+
+    color:var(--green-dark);
+
+    font-size:14px;
+
+    margin-bottom:30px;
+}
+
+h1{
+
+    font-size:3.2rem;
+
+    font-weight:600;
+
+    line-height:1.15;
+
+    margin-bottom:20px;
+}
+
+.description{
+
+    color:var(--text-secondary);
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+
+    max-width:650px;
+}
+
+/* ===========================
+   RESPOSTAS
+=========================== */
+
+.answers{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+}
+
+.answer-btn{
+
+    border:none;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:22px;
+
+    text-align:left;
+
+    font-size:16px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:.25s ease;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.03);
+}
+
+.answer-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   PROGRESSO
+=========================== */
+
+.progress-section{
+
+    margin-top:45px;
+}
+
+.progress-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:10px;
+
+    font-size:14px;
+
+    color:var(--text-secondary);
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:8px;
+
+    background:#e5e7eb;
+
+    border-radius:999px;
+
+    overflow:hidden;
+}
+
+#progress-fill{
+
+    width:0%;
+
+    height:100%;
+
+    border-radius:999px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #6e9d76,
+        #97c49d
+    );
+
+    transition:.5s ease;
+}
+
+/* ===========================
+   LOADING
+=========================== */
+
+.loading-screen,
+.result-screen,
+.success-screen{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    background:var(--bg);
+
+    padding:30px;
+}
+
+.loading-card,
+.result-card,
+.success-card{
+
+    width:100%;
+    max-width:850px;
+
+    background:white;
+
+    border-radius:32px;
+
+    padding:70px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+}
+
+.loading-card h1{
+
+    margin-bottom:30px;
+}
+
+#loading-text{
+
+    font-size:18px;
+
+    color:var(--text-secondary);
+
+    animation:pulse 1.5s infinite;
+}
+
+/* ===========================
+   RESULTADO
+=========================== */
+
+.result-number{
+
+    font-size:7rem;
+
+    font-weight:700;
+
+    color:var(--green);
+
+    margin:30px 0;
+}
+
+.result-description{
+
+    color:var(--text-secondary);
+
+    max-width:600px;
+
+    margin:auto;
+
+    line-height:1.8;
+}
+
+.divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:#e5e7eb;
+
+    margin:50px 0;
+}
+
+.small-title{
+
+    color:var(--green-dark);
+
+    font-size:14px;
+
+    margin-bottom:12px;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+}
+
+.final-question h2{
+
+    font-size:2rem;
+
+    margin-bottom:15px;
+}
+
+.final-question p{
+
+    color:var(--text-secondary);
+}
+
+/* ===========================
+   BOTÕES
+=========================== */
+
+.final-buttons{
+
+    margin-top:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+}
+
+.final-buttons button{
+
+    padding:16px 28px;
+
+    border:none;
+
+    border-radius:999px;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+#accept{
+
+    background:#111;
+
+    color:white;
+}
+
+#accept:hover{
+
+    transform:translateY(-2px);
+}
+
+#review{
+
+    background:#f1f1f1;
+
+    color:#111;
+}
+
+#review:hover{
+
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   SUCESSO
+=========================== */
+
+.success-info{
+
+    margin-top:40px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+.info-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:18px 20px;
+
+    background:#f8f8f8;
+
+    border-radius:16px;
+}
+
+/* ===========================
+   UTILIDADES
+=========================== */
+
+.hidden{
+    display:none !important;
+}
+
+@keyframes pulse{
+
+    0%{
+        opacity:.5;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:.5;
+    }
+}
+
+/* ===========================
+   RESPONSIVO
+=========================== */
+
+@media(max-width:768px){
+
+    .card,
+    .loading-card,
+    .result-card,
+    .success-card{
+
+        padding:35px;
+    }
+
+    h1{
+
+        font-size:2.2rem;
+    }
+
+    .result-number{
+
+        font-size:5rem;
+    }
+
+    .final-buttons{
+
+        flex-direction:column;
+    }
+
+    .info-row{
+
+        flex-direction:column;
+
+        gap:8px;
+    }
+}

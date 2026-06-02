@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Análise de Compatibilidade</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- EFEITO DE FUNDO -->
+    <div class="background-glow"></div>
+
+    <!-- CONTAINER PRINCIPAL -->
+    <main class="container">
+
+        <section class="card">
+
+            <div class="header">
+
+                <span class="badge">
+                    Sistema de Compatibilidade v2.0
+                </span>
+
+                <h1 id="question">
+                    Carregando...
+                </h1>
+
+                <p class="description">
+                    Esta análise utiliza algoritmos avançados para detectar padrões de compatibilidade humana.
+                </p>
+
+            </div>
+
+            <!-- RESPOSTAS -->
+            <div id="answers" class="answers"></div>
+
+            <!-- PROGRESSO -->
+            <div class="progress-section">
+
+                <div class="progress-info">
+
+                    <span>
+                        Progresso
+                    </span>
+
+                    <span id="progress-text">
+                        0%
+                    </span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div id="progress-fill"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- TELA DE PROCESSAMENTO -->
+    <section
+        id="loading-screen"
+        class="loading-screen hidden"
+    >
+
+        <div class="loading-card">
+
+            <span class="badge">
+                Processando
+            </span>
+
+            <h1>
+                Analisando Resultados
+            </h1>
+
+            <div class="loading-lines">
+
+                <p id="loading-text">
+                    Inicializando sistema...
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RESULTADO -->
+    <section
+        id="result-screen"
+        class="result-screen hidden"
+    >
+
+        <div class="result-card">
+
+            <span class="badge">
+                Resultado Final
+            </span>
+
+            <h1>
+                Compatibilidade Detectada
+            </h1>
+
+            <div class="result-number">
+                98%
+            </div>
+
+            <p class="result-description">
+
+                Após análise completa das respostas,
+                foi identificado um nível extremamente elevado
+                de compatibilidade.
+
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="final-question">
+
+                <p class="small-title">
+                    Recomendação do Sistema
+                </p>
+
+                <h2>
+                    Você aceita ser meu ficante?
+                </h2>
+
+                <p>
+                    Com grandes possibilidades de crescimento interno.
+                </p>
+
+            </div>
+
+            <div class="final-buttons">
+
+                <button id="accept">
+                    Aceitar proposta
+                </button>
+
+                <button id="review">
+                    Solicitar revisão
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TELA DE SUCESSO -->
+    <section
+        id="success-screen"
+        class="success-screen hidden"
+    >
+
+        <div class="success-card">
+
+            <span class="badge">
+                Proposta Aprovada
+            </span>
+
+            <h1>
+                Parabéns.
+            </h1>
+
+            <p>
+                Sua candidatura foi aprovada com sucesso.
+            </p>
+
+            <div class="success-info">
+
+                <div class="info-row">
+
+                    <span>
+                        Cargo Atual
+                    </span>
+
+                    <strong>
+                        Ficante
+                    </strong>
+
+                </div>
+
+                <div class="info-row">
+
+                    <span>
+                        Possibilidade de Promoção
+                    </span>
+
+                    <strong>
+                        Muito Alta 📈
+                    </strong>
+
+                </div>
+
+                <div class="info-row">
+
+                    <span>
+                        Status
+                    </span>
+
+                    <strong>
+                        Em observação para futuras oportunidades
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
